@@ -334,7 +334,7 @@ const Index = () => {
           <div className="flex justify-between h-16 items-center">
             <div className="flex items-center">
               <ChefHat className="w-8 h-8 text-orange-500" />
-              <span className="ml-2 text-2xl font-semibold text-gray-900">Cook Book</span>
+              <span className="ml-2 text-2xl font-semibold text-gray-900">Cook-Like-Chef</span>
             </div>
             <div className="hidden md:flex space-x-8">
               <Button variant="ghost" onClick={() => navigate("/")}>Home</Button>
@@ -620,7 +620,7 @@ const Index = () => {
       <div className="bg-black/50 backdrop-blur-sm">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
           <div className="text-center">
-            <h2 className="text-3xl font-bold text-white mb-8">Why Choose Our Cookbook?</h2>
+            <h2 className="text-3xl font-bold text-white mb-8">Why Choose Our Cook-Like-Chef?</h2>
             <div className="grid grid-cols-1 gap-8 sm:grid-cols-3">
               <div>
                 <div className="flex items-center justify-center">
@@ -660,7 +660,7 @@ const Index = () => {
             <div className="flex-1 text-center md:text-left">
               <h2 className="text-3xl font-bold text-gray-900 mb-4"></h2>
               <p className="text-lg text-gray-600 max-w-2xl">
-                Welcome to my cookbook website! I'm passionate about sharing delicious recipes that bring joy to your kitchen. 
+                Welcome to my Cook-Like-Chef website! I'm passionate about sharing delicious recipes that bring joy to your kitchen. 
                 This platform is designed to make cooking accessible and enjoyable for everyone, from beginners to experienced chefs. 
                 Here you'll find a carefully curated collection of recipes across different categories, with detailed instructions 
                 and nutritional information to help you make informed choices about what you cook and eat.
@@ -673,7 +673,7 @@ const Index = () => {
       <div className="bg-orange-50 py-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center">
-            <h2 className="text-3xl font-bold text-gray-900 mb-4">Join Our Cookbook Community</h2>
+            <h2 className="text-3xl font-bold text-gray-900 mb-4">Join Our Cook-Like-Chef Community</h2>
             <p className="text-lg text-gray-600 mb-8 max-w-2xl mx-auto">
               Subscribe to our newsletter and receive weekly recipes, cooking tips, and exclusive content directly in your inbox.
             </p>
