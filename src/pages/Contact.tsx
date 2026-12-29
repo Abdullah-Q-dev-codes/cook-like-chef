@@ -14,7 +14,7 @@ const Contact = () => {
           <div className="flex justify-between h-16 items-center">
             <div className="flex items-center cursor-pointer" onClick={() => navigate("/")}>
               <ChefHat className="w-8 h-8 text-orange-500" />
-              <span className="ml-2 text-2xl font-semibold text-gray-900">Cook Book</span>
+              <span className="ml-2 text-2xl font-semibold text-gray-900">Cook-Like-Chef</span>
             </div>
             <div className="hidden md:flex space-x-8">
               <Button variant="ghost" onClick={() => navigate("/")}>Home</Button>
@@ -35,7 +35,7 @@ const Contact = () => {
               <Mail className="w-6 h-6 text-orange-500" />
               <div>
                 <h3 className="text-lg font-semibold">Email</h3>
-                <p className="text-gray-600">Balajiparvathi13@gmail.com</p>
+                <p className="text-gray-600">abcd@gmail.com</p>
               </div>
             </div>
 
@@ -43,7 +43,7 @@ const Contact = () => {
               <Phone className="w-6 h-6 text-orange-500" />
               <div>
                 <h3 className="text-lg font-semibold">Phone</h3>
-                <p className="text-gray-600">+91 9092157699</p>
+                <p className="text-gray-600">+91 9092676767</p>
               </div>
             </div>
 
@@ -52,7 +52,7 @@ const Contact = () => {
               <div>
                 <h3 className="text-lg font-semibold">Address</h3>
                 <p className="text-gray-600">
-                  Vadapalani<br />
+                  Guindy<br />
                   Chennai, India
                 </p>
               </div>
