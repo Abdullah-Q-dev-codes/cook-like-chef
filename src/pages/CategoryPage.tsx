@@ -80,7 +80,7 @@ const CategoryPage = () => {
           <div className="flex justify-between h-16 items-center">
             <div className="flex items-center cursor-pointer" onClick={() => navigate("/")}>
               <ChefHat className="w-8 h-8 text-orange-500" />
-              <span className="ml-2 text-2xl font-semibold text-gray-900 dark:text-white">Cook Book</span>
+              <span className="ml-2 text-2xl font-semibold text-gray-900 dark:text-white">Cook-Like-Chef</span>
             </div>
             <div className="hidden md:flex space-x-8">
               <Button variant="ghost" className="text-gray-700 dark:text-gray-200 hover:text-gray-900 dark:hover:text-white" onClick={() => navigate("/")}>Home</Button>
