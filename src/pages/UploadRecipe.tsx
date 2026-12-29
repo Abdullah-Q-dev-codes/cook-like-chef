@@ -85,7 +85,7 @@ const UploadRecipe = () => {
             aria-label="Cook Book home"
           >
             <ChefHat className="h-8 w-8 text-orange-500" />
-            <span className="text-xl font-semibold">Cook Book</span>
+            <span className="text-xl font-semibold">Cook-Like-Chef</span>
           </button>
           <Button variant="ghost" onClick={() => navigate("/profile")}>
             <ArrowLeft className="mr-2 h-4 w-4" />
