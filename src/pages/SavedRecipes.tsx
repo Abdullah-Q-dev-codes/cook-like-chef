@@ -111,7 +111,7 @@ const SavedRecipes = () => {
           <div className="flex justify-between h-16 items-center">
             <div className="flex items-center cursor-pointer" onClick={() => navigate("/")}>
               <ChefHat className="w-8 h-8 text-orange-500" />
-              <span className="ml-2 text-2xl font-semibold text-gray-900 dark:text-gray-100">Cook Book</span>
+              <span className="ml-2 text-2xl font-semibold text-gray-900 dark:text-gray-100">Cook-Like-Chef</span>
             </div>
             
             {/* Desktop Navigation */}
