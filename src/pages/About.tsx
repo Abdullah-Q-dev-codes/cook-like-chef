@@ -14,7 +14,7 @@ const About = () => {
           <div className="flex justify-between h-16 items-center">
             <div className="flex items-center cursor-pointer" onClick={() => navigate("/")}>
               <ChefHat className="w-8 h-8 text-orange-500" />
-              <span className="ml-2 text-2xl font-semibold text-gray-900">Cook Book</span>
+              <span className="ml-2 text-2xl font-semibold text-gray-900">Cook-Like-Chef</span>
             </div>
             <div className="hidden md:flex space-x-8">
               <Button variant="ghost" onClick={() => navigate("/")}>Home</Button>
@@ -26,7 +26,7 @@ const About = () => {
       </nav>
 
       <div className="max-w-4xl mx-auto px-4 py-12">
-        <h1 className="text-4xl font-bold text-gray-900 mb-8">About Cook Book</h1>
+        <h1 className="text-4xl font-bold text-gray-900 mb-8">About Cook-Like-Chef</h1>
         
         <div className="space-y-8">
           <section>
@@ -66,9 +66,9 @@ const About = () => {
                   together through the love of cooking.
                 </p>
                 <div className="mt-3">
-                  <p className="text-sm text-gray-500">📍 Vadapalani, Chennai</p>
-                  <p className="text-sm text-gray-500">📧 Balajiparvathi13@gmail.com</p>
-                  <p className="text-sm text-gray-500">📞 +91 9092157699</p>
+                  <p className="text-sm text-gray-500">📍 guindy, Chennai</p>
+                  <p className="text-sm text-gray-500">📧 abcd@gmail.com</p>
+                  <p className="text-sm text-gray-500">📞 +91 9092156666</p>
                 </div>
               </div>
             </div>
@@ -80,7 +80,7 @@ const About = () => {
               Create an account to save your favorite recipes, share your cooking experiences, 
               and be part of our growing community of food enthusiasts. Whether you're a 
               beginner or an experienced chef, there's always something new to discover 
-              at Cook Book.
+              at Cook-Like-Chef.
             </p>
           </section>
         </div>
